@@ -18,11 +18,28 @@ An open-source Pine Script v5 analytical overlay for CME, COMEX, and NYMEX futur
 2. Open **Pine Editor** at the bottom, paste the full contents of `Futures_Prop_Risk_Session_Diagnostics.pine`, and click **Save**.
 3. Click **Add to chart** and adjust your Daily Loss Limit (`$`), Max Risk (`%`), Stop Loss (`Ticks`), and Round-Turn Fee (`$`) in the indicator settings.
 
-## Full Offline Strategy & Portfolio Evaluator for Windows
+## AI Agent Skills (Agensi.io)
+
+- **Creator Storefront:** [AIPID on Agensi.io](https://www.agensi.io/creators/aipid)
+- **Free Skill (`$0`):** [Futures Prop Risk Pinescript](https://www.agensi.io/skills/futures-prop-risk-pinescript)
+- **Related Live Skills:** [Prop Firm & Multi-Strategy Monte Carlo Auditor (`$9`)](https://www.agensi.io/skills/prop-firm-monte-carlo-auditor) | [Trading Strategy Overfitting & DSR Validator (`$0`)](https://www.agensi.io/skills/trading-strategy-overfitting-dsr-validator)
+
+## Full Offline Strategy & Portfolio Evaluator + Windows Suite (Microsoft Store Live `5/5`)
 
 Need to export your TradingView Strategy Tester "List of Trades" (CSV/XLSX), Tradovate, NinjaTrader 8, or TopstepX logs to audit Apex Intraday Trailing (`+$100` safety lock) vs Topstep EOD, run 5,000 Monte Carlo simulations, and combine up to 20 strategies?
 
 ![Futures Backtest & Prop Firm Evaluator](preview_futures_prop.png)
 
-- **Windows Desktop App:** [Microsoft Store (`Futures Backtest & Prop Firm Evaluator`)](https://apps.microsoft.com/detail/9NP8DQZ70T4V) / [Gumroad Free](https://aipid.gumroad.com/l/tv-futures-prop-free)
-- **Web Utilities Hub:** [Online Trading & Forensics Tools](https://mt5-forensics-tools.pages.dev/)
+- **Web Utilities Hub (`100%` Client-Side):** [mt5-forensics-tools.pages.dev](https://mt5-forensics-tools.pages.dev)
+
+| Windows Offline Utility (by AIPID) | Microsoft Store (Live) | Gumroad Free |
+| :--- | :--- | :--- |
+| **Futures Backtest & Prop Firm Evaluator** | [Microsoft Store (`9NP8DQZ70T4V`)](https://apps.microsoft.com/detail/9NP8DQZ70T4V) | [Gumroad](https://aipid.gumroad.com/l/tv-futures-prop-free) |
+| **MT5/MT4 Backtest & Portfolio Forensics** | [Microsoft Store (`9P76PR240BHM`)](https://apps.microsoft.com/detail/9P76PR240BHM) | [Gumroad](https://aipid.gumroad.com/l/aipid-forensics-free) |
+| **MT4/MT5/cTrader Tax FIFO & Prop Payout Ledger** | [Microsoft Store (`9NVSWJXGX051`)](https://apps.microsoft.com/detail/9NVSWJXGX051) | [Gumroad](https://aipid.gumroad.com/l/tradetax-ledger-free) |
+| **PDF Bank Statement to XLSX & QBO Offline** | [Microsoft Store (`9P7ZL1J95X1X`)](https://apps.microsoft.com/detail/9P7ZL1J95X1X) | [Gumroad](https://aipid.gumroad.com/l/statement-reconcile-free) |
+| **DemoForge Offline** | [Microsoft Store (`9P4XTPWSZ0N5`)](https://apps.microsoft.com/detail/9P4XTPWSZ0N5) | [Gumroad](https://aipid.gumroad.com/l/demoforge-offline-free) |
+
+## Recommended GitHub Topics SEO
+
+`agent-skills`, `claude-code`, `pinescript`, `tradingview`, `futures`, `prop-firm`, `quant-trading`
