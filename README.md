@@ -4,6 +4,8 @@ An open-source Pine Script v5 analytical overlay for CME, COMEX, and NYMEX futur
 
 ## What It Computes on Your Chart
 
+![TradingView Futures Prop Risk and Session Diagnostics Demo](assets/demo_futures_prop_hud.gif)
+
 - **Automatic Contract Spec Lookup (15 Roots):** Detects tick value and point value for `/ES`, `/MES`, `/NQ`, `/MNQ`, `/YM`, `/MYM`, `/RTY`, `/M2K`, `/GC`, `/MGC`, `/CL`, `/MCL`, `/6E`, `/ZB`, and `/ZN`, with exchange metadata fallback and manual overrides.
 - **Max Safe Contracts Formula:**
   - `Trade Risk Budget = Daily Loss Limit * (Max Risk % / 100)`
