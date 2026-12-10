@@ -45,3 +45,8 @@ Need to export your TradingView Strategy Tester "List of Trades" (CSV/XLSX), Tra
 ## Recommended GitHub Topics SEO
 
 `agent-skills`, `claude-code`, `pinescript`, `tradingview`, `futures`, `prop-firm`, `quant-trading`
+
+## Feedback, Broken Formats & Ratings
+
+- **Report a broken TradingView / Tradovate / NinjaTrader 8 / TopstepX CSV or XLSX:** Open a [Broken Format Issue](.github/ISSUE_TEMPLATE/broken_format.md) with the sanitized header row (no account numbers) or a [Feature Request](.github/ISSUE_TEMPLATE/feature_request.md).
+- **Found this useful?** Star this repository so other quants can find it, and if you use the Windows offline utility (**Futures Backtest & Prop Firm Evaluator**), an honest rating on [Microsoft Store (`9NP8DQZ70T4V`)](https://apps.microsoft.com/detail/9NP8DQZ70T4V) helps guide the next release.
